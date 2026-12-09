@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+type: software
+title: "MergeML: code and results"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/devharsh/MergeML"
+authors:
+  - family-names: "Trivedi"
+    given-names: "Devharsh"
+    orcid: "https://orcid.org/0000-0001-6374-7249"
+keywords:
+  - federated learning
+  - homomorphic encryption
+  - CKKS
+  - multi-key CKKS
+  - privacy-preserving machine learning
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: "Trivedi"
+      given-names: "Devharsh"
+      orcid: "https://orcid.org/0000-0001-6374-7249"
+  title: "MergeML: Privacy-Preserving Federation of Decision Layers over Private Feature Extractors with Single-Key and Multi-key CKKS (Short Paper)"
+  collection-title: "Cyber Security, Cryptology, and Machine Learning"
+  conference:
+    name: "International Symposium on Cyber Security, Cryptology, and Machine Learning (CSCML 2026)"
+  collection-type: "proceedings"
+  notes: "Lecture Notes in Computer Science, vol. 17167"
+  volume: 17167
+  start: 386
+  end: 397
+  publisher:
+    name: "Springer Nature Switzerland"
+  year: 2026
+  doi: "10.1007/978-3-032-42447-1_26"

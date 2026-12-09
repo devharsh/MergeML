@@ -1,0 +1,5 @@
+poly_n,coeff_mod_bits,usable_levels,depth_required_deg2,depth_sufficient,ct_kb,enc_ms,extractor_ms,dec_ms,query_ms_total,label
+8192,60-40-40-60,2,4,0,326.6,5.58,139.33,,,training set (paper Table 6)
+16384,60-40-40-40-40-60,4,4,1,1029.4,13.86,573.05,0.89,587.8,deeper set (paper Table 6)
+16384,60-40-40-40-40-40-60,5,4,1,1221.8,16.09,770.13,1.79,788.01,"inference, degree 2"
+32768,60-40-40-40-40-40-40-60,6,4,1,2830.5,36.67,2311.94,5.81,2354.43,"inference, degree 3"

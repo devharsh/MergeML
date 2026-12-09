@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "K": 3,
+  "rounds": 100,
+  "local_epochs": 1,
+  "batch": 32,
+  "lr": 0.05,
+  "hidden": [
+    16,
+    8
+  ],
+  "dirichlet_alpha": 1.0,
+  "input_dim": 61,
+  "data_source": "ucimlrepo id=144"
+}

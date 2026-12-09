@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+results/german_cache.parquet
+gen_results.tex
+.DS_Store

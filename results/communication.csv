@@ -1,0 +1,5 @@
+method,params_shared_per_round
+local,0
+mergeml,18
+splitml,992
+fedavg,1146
