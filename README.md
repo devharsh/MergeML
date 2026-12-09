@@ -4,7 +4,7 @@ Code and measured results for the paper:
 
 > Devharsh Trivedi. MergeML: Privacy-Preserving Federation of Decision Layers over Private Feature Extractors with Single-Key and Multi-key CKKS (Short Paper). In *Cyber Security, Cryptology, and Machine Learning* (CSCML 2026), Lecture Notes in Computer Science, vol. 17167, pp. 386-397. Springer, 2026. https://doi.org/10.1007/978-3-032-42447-1_26
 
-MergeML lets clients keep their own input-side feature extractors private and federate only the shared output-side decision layer, encrypted with single-key or multi-key CKKS. It is the dual of SplitML ([Trivedi, Boudguiga, Kaaniche and Triandopoulos, Electronics 15(2):267, 2026](https://doi.org/10.3390/electronics15020267)), which shares the input side instead.
+MergeML lets clients keep their own input-side feature extractors private and federate only the shared output-side decision layer, encrypted with single-key or multi-key CKKS. It is the dual of SplitML ([Trivedi, Boudguiga, Kaaniche and Triandopoulos, Electronics 15(2):267, 2026](https://doi.org/10.3390/electronics15020267); code at https://github.com/devharsh/SplitML), which shares the input side instead.
 
 ## Contents
 
